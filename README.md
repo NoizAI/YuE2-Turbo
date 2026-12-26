@@ -20,6 +20,8 @@
 
 **YuE2-Turbo is an inference acceleration and serving layer for [YuE2](https://github.com/multimodal-art-projection/YuE).** It keeps the released `YuE2-3B` weights and the standard generation recipe (BF16, 32 flow-matching steps) and replaces how they are executed: the autoregressive stages run on **vLLM**, all weights stay **resident on the GPU**, acoustic synthesis is **batched across requests**, and an **HTTP job API + browser Studio** turn one GPU into a concurrent song-generation service.
 
+> **No GPU?** Try YuE2 in the browser on [Noiz AI](https://noiz.ai/lp/yue2?utm_source=github&utm_medium=readme&utm_campaign=yue2-turbo).
+
 | Scenario | Original YuE2 | YuE2-Turbo | Speedup |
 |---|---:|---:|---:|
 | Single request (RTF, lower is better) | 0.290 | 0.173 | **1.68×** |
