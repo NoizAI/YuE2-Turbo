@@ -12,6 +12,7 @@
 
 <p align="center">
   <a href="https://yue.noizai.net/zh">🎧 免费在线体验</a> ·
+  <a href="https://map-yue2.github.io/">🌐 YuE2 项目主页</a> ·
   <a href="https://noiz.ai/lp/zh/yue2">✨ Noiz 商用工作台</a> ·
   <a href="https://developers.noiz.ai/docs-text-to-music">🔌 托管 API</a> ·
   <a href="#环境要求">🧰 环境要求</a> ·
@@ -20,7 +21,7 @@
   <a href="https://huggingface.co/m-a-p/YuE2-3B">🤗 权重下载</a>
 </p>
 
-> **没有本地 GPU？** 直接打开 **[NOIZ × YuE2 在线音乐工作台](https://yue.noizai.net/zh)** 免费体验文生音乐、AI 翻唱与纯音乐编曲，或访问官方商用平台 **[noiz.ai/lp/zh/yue2](https://noiz.ai/lp/zh/yue2)** 与托管 **[开发者 API](https://developers.noiz.ai/docs-text-to-music)**。
+> **没有本地 GPU？** 直接打开 **[NOIZ × YuE2 在线音乐工作台](https://yue.noizai.net/zh)** 免费体验文生音乐、AI 翻唱与纯音乐编曲（开源权重 Suno 替代方案），在 **[YuE2 项目主页](https://map-yue2.github.io/)** 试听论文样例，或访问商用平台 **[noiz.ai/lp/zh/yue2](https://noiz.ai/lp/zh/yue2)** 与托管 **[开发者 API](https://developers.noiz.ai/docs-text-to-music)**。
 
 **YuE2-Turbo 是面向 [YuE2](https://github.com/multimodal-art-projection/YuE) 的推理加速与生产服务化方案。** 在保持官方发布的 `YuE2-3B` 权重与标准生成规格（BF16、32 步 flow-matching 采样）完全一致的前提下，重构了底层执行架构：自回归（AR）阶段采用 **vLLM** 加速，全流程权重 **常驻 GPU 显存**，非自回归声学阶段（NAR）支持 **跨请求批处理**，并提供开箱即用的 **HTTP 异步任务 API + 网页版 Studio Web UI**，单张 GPU 即可高效承载多用户并发生成。
 

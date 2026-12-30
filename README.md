@@ -11,8 +11,9 @@
 <p align="center"><strong>Same YuE2 model. 1.68× faster per song. 3.31× more songs per GPU.</strong></p>
 
 <p align="center">
-  <a href="https://yue.noizai.net/">🎧 Try Free Online Studio</a> ·
-  <a href="https://noiz.ai/lp/yue2">✨ Commercial Studio</a> ·
+  <a href="https://yue.noizai.net/">🎧 Try YuE2 Online</a> ·
+  <a href="https://map-yue2.github.io/">🌐 YuE2 Project Page</a> ·
+  <a href="https://noiz.ai/lp/yue2">✨ Noiz Commercial Studio</a> ·
   <a href="https://developers.noiz.ai/docs-text-to-music">🔌 Hosted API</a> ·
   <a href="#environment">🧰 Environment</a> ·
   <a href="#deploy-the-accelerated-service">🚀 Deploy</a> ·
@@ -20,7 +21,7 @@
   <a href="https://huggingface.co/m-a-p/YuE2-3B">🤗 Weights</a>
 </p>
 
-> **No GPU handy?** Try YuE2 free in your browser at **[NOIZ × YuE2 Studio](https://yue.noizai.net/)** (Text-to-Song, AI Song Cover & Instrumental), or use the commercially licensed studio at **[noiz.ai/lp/yue2](https://noiz.ai/lp/yue2)** and hosted **[Text-to-Music API](https://developers.noiz.ai/docs-text-to-music)**.
+> **No GPU handy?** Try YuE2 free in your browser at **[NOIZ × YuE2 Studio](https://yue.noizai.net/)** (Text-to-Song, AI Song Cover & Instrumental — an open-weight full-song alternative to Suno), explore audio samples on the **[YuE2 Project Page](https://map-yue2.github.io/)**, or use the commercially licensed studio at **[noiz.ai/lp/yue2](https://noiz.ai/lp/yue2)** and hosted **[Text-to-Music API](https://developers.noiz.ai/docs-text-to-music)**.
 
 **YuE2-Turbo is an inference acceleration and serving layer for [YuE2](https://github.com/multimodal-art-projection/YuE).** It keeps the released `YuE2-3B` weights and the standard generation recipe (BF16, 32 flow-matching steps) and replaces how they are executed: the autoregressive stages run on **vLLM**, all weights stay **resident on the GPU**, acoustic synthesis is **batched across requests**, and an **HTTP job API + browser Studio** turn one GPU into a concurrent song-generation service.
 
